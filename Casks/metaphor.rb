@@ -1,6 +1,6 @@
 cask "metaphor" do
-  version "0.0.84"
-  sha256 "da3c9e9cfccdde9350370f83e90f1820b390ffbabceed23bc23fedf9c8e51e95"
+  version "0.0.85"
+  sha256 "aa2f24a1c21e9066ec83a2a9ac07c5e9d9f5e87fe903a07e470e59c7be3ec005"
 
   url "https://github.com/metaphor-labs/metaphor-desktop/releases/download/desktop-v#{version}/Metaphor_#{version}_aarch64.dmg"
   name "Metaphor"
